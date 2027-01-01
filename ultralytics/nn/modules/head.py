@@ -539,8 +539,7 @@ class OBB(Detect):
 
 class OBB26(OBB):
     """YOLO26 OBB detection head for detection with rotation models. This class extends the OBB head with modified angle
-    processing that outputs raw angle predictions without sigmoid transformation, compared to the original
-    OBB class.
+    processing that outputs raw angle predictions without sigmoid transformation, compared to the original OBB class.
 
     Attributes:
         ne (int): Number of extra parameters.
